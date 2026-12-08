@@ -297,7 +297,7 @@ PRIORITY_EMOJI = {"P1": "🚨", "P2": "🔴", "P3": "🟡", "P4": "🟢"}
 def render_classification(c: IncidentClassification, eval_results: dict = None) -> str:
     sovereign_badge = " 🔐 SOVEREIGN FLAG" if c.sovereign_flag else ""
     lines = [
-        f"## {PRIORITY_EMOJI.get(c.priority, "⚠️")} {c.priority} — {c.incident_id}{sovereign_badge}",
+        f"## {PRIORITY_EMOJI.get(c.priority, '⚠️')} {c.priority} — {c.incident_id}{sovereign_badge}",
         f"**Category**: {c.category} / {c.subcategory}",
         f"**Impact**: {c.impact_scope}",
         f"**→ Routed to**: {c.assigned_team}",
