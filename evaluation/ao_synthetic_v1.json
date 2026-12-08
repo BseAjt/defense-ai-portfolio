@@ -1,0 +1,2652 @@
+[
+  {
+    "id": "AO-0-0",
+    "split": "dev",
+    "document": "Avis fictif AO-0-0 — bibliothèque. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-0-1",
+    "split": "dev",
+    "document": "Avis fictif AO-0-1 — bibliothèque. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-0-2",
+    "split": "dev",
+    "document": "Avis fictif AO-0-2 — bibliothèque. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-0-3",
+    "split": "dev",
+    "document": "Avis fictif AO-0-3 — bibliothèque. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-0-4",
+    "split": "dev",
+    "document": "Avis fictif AO-0-4 — bibliothèque. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-0-5",
+    "split": "dev",
+    "document": "Avis fictif AO-0-5 — bibliothèque. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-1-0",
+    "split": "dev",
+    "document": "Avis fictif AO-1-0 — médiathèque. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-1-1",
+    "split": "dev",
+    "document": "Avis fictif AO-1-1 — médiathèque. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-1-2",
+    "split": "dev",
+    "document": "Avis fictif AO-1-2 — médiathèque. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-1-3",
+    "split": "dev",
+    "document": "Avis fictif AO-1-3 — médiathèque. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-1-4",
+    "split": "dev",
+    "document": "Avis fictif AO-1-4 — médiathèque. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-1-5",
+    "split": "dev",
+    "document": "Avis fictif AO-1-5 — médiathèque. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-2-0",
+    "split": "test",
+    "document": "Avis fictif AO-2-0 — atelier municipal. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-2-1",
+    "split": "test",
+    "document": "Avis fictif AO-2-1 — atelier municipal. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-2-2",
+    "split": "test",
+    "document": "Avis fictif AO-2-2 — atelier municipal. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-2-3",
+    "split": "test",
+    "document": "Avis fictif AO-2-3 — atelier municipal. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-2-4",
+    "split": "test",
+    "document": "Avis fictif AO-2-4 — atelier municipal. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-2-5",
+    "split": "test",
+    "document": "Avis fictif AO-2-5 — atelier municipal. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-3-0",
+    "split": "test",
+    "document": "Avis fictif AO-3-0 — centre culturel. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-3-1",
+    "split": "test",
+    "document": "Avis fictif AO-3-1 — centre culturel. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-3-2",
+    "split": "test",
+    "document": "Avis fictif AO-3-2 — centre culturel. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-3-3",
+    "split": "test",
+    "document": "Avis fictif AO-3-3 — centre culturel. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-3-4",
+    "split": "test",
+    "document": "Avis fictif AO-3-4 — centre culturel. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-3-5",
+    "split": "test",
+    "document": "Avis fictif AO-3-5 — centre culturel. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-4-0",
+    "split": "test",
+    "document": "Avis fictif AO-4-0 — université. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-4-1",
+    "split": "test",
+    "document": "Avis fictif AO-4-1 — université. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-4-2",
+    "split": "test",
+    "document": "Avis fictif AO-4-2 — université. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-4-3",
+    "split": "test",
+    "document": "Avis fictif AO-4-3 — université. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-4-4",
+    "split": "test",
+    "document": "Avis fictif AO-4-4 — université. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-4-5",
+    "split": "test",
+    "document": "Avis fictif AO-4-5 — université. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-5-0",
+    "split": "test",
+    "document": "Avis fictif AO-5-0 — musée. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-5-1",
+    "split": "test",
+    "document": "Avis fictif AO-5-1 — musée. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-5-2",
+    "split": "test",
+    "document": "Avis fictif AO-5-2 — musée. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-5-3",
+    "split": "test",
+    "document": "Avis fictif AO-5-3 — musée. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-5-4",
+    "split": "test",
+    "document": "Avis fictif AO-5-4 — musée. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-5-5",
+    "split": "test",
+    "document": "Avis fictif AO-5-5 — musée. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-6-0",
+    "split": "test",
+    "document": "Avis fictif AO-6-0 — centre sportif. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-6-1",
+    "split": "test",
+    "document": "Avis fictif AO-6-1 — centre sportif. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-6-2",
+    "split": "test",
+    "document": "Avis fictif AO-6-2 — centre sportif. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-6-3",
+    "split": "test",
+    "document": "Avis fictif AO-6-3 — centre sportif. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-6-4",
+    "split": "test",
+    "document": "Avis fictif AO-6-4 — centre sportif. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-6-5",
+    "split": "test",
+    "document": "Avis fictif AO-6-5 — centre sportif. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-7-0",
+    "split": "test",
+    "document": "Avis fictif AO-7-0 — archives. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-7-1",
+    "split": "test",
+    "document": "Avis fictif AO-7-1 — archives. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-7-2",
+    "split": "test",
+    "document": "Avis fictif AO-7-2 — archives. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-7-3",
+    "split": "test",
+    "document": "Avis fictif AO-7-3 — archives. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-7-4",
+    "split": "test",
+    "document": "Avis fictif AO-7-4 — archives. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-7-5",
+    "split": "test",
+    "document": "Avis fictif AO-7-5 — archives. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-8-0",
+    "split": "test",
+    "document": "Avis fictif AO-8-0 — service administratif. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-8-1",
+    "split": "test",
+    "document": "Avis fictif AO-8-1 — service administratif. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-8-2",
+    "split": "test",
+    "document": "Avis fictif AO-8-2 — service administratif. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-8-3",
+    "split": "test",
+    "document": "Avis fictif AO-8-3 — service administratif. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-8-4",
+    "split": "test",
+    "document": "Avis fictif AO-8-4 — service administratif. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-8-5",
+    "split": "test",
+    "document": "Avis fictif AO-8-5 — service administratif. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-9-0",
+    "split": "test",
+    "document": "Avis fictif AO-9-0 — école fictive. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 80,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-9-1",
+    "split": "test",
+    "document": "Avis fictif AO-9-1 — école fictive. conformite_reglementaire : appréciation fictive 6 sur dix. fit_strategique : appréciation fictive 6 sur dix. faisabilite_technique : appréciation fictive 6 sur dix. attractivite_commerciale : appréciation fictive 6 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 6 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO CONDITIONNEL",
+    "expected_score": 60,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-9-2",
+    "split": "test",
+    "document": "Avis fictif AO-9-2 — école fictive. conformite_reglementaire : appréciation fictive 3 sur dix. fit_strategique : appréciation fictive 3 sur dix. faisabilite_technique : appréciation fictive 3 sur dix. attractivite_commerciale : appréciation fictive 3 sur dix. risques : appréciation fictive 3 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 3 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 3,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 3 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 30,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-9-3",
+    "split": "test",
+    "document": "Avis fictif AO-9-3 — école fictive. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 9 sur dix. faisabilite_technique : appréciation fictive 9 sur dix. attractivite_commerciale : appréciation fictive 9 sur dix. risques : appréciation fictive 9 sur dix. Blocage fictif déclaré.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [
+          "Blocage fictif déclaré"
+        ],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 9 sur dix."
+      }
+    ],
+    "expected": "NO-GO",
+    "expected_score": 90,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-9-4",
+    "split": "test",
+    "document": "Avis fictif AO-9-4 — école fictive. conformite_reglementaire : appréciation fictive 9 sur dix. fit_strategique : appréciation fictive 4 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 5 sur dix. risques : appréciation fictive 6 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 9,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 9 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 4,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 4 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 5,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 5 sur dix."
+      },
+      {
+        "criterion": "risques",
+        "score": 6,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "risques : appréciation fictive 6 sur dix."
+      }
+    ],
+    "expected": "GO",
+    "expected_score": 67,
+    "annotation": "policy_fixture_not_human_reviewed"
+  },
+  {
+    "id": "AO-9-5",
+    "split": "test",
+    "document": "Avis fictif AO-9-5 — école fictive. conformite_reglementaire : appréciation fictive 8 sur dix. fit_strategique : appréciation fictive 8 sur dix. faisabilite_technique : appréciation fictive 8 sur dix. attractivite_commerciale : appréciation fictive 8 sur dix. risques : appréciation fictive 8 sur dix.",
+    "criteria": [
+      {
+        "criterion": "conformite_reglementaire",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "conformite_reglementaire : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "fit_strategique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "fit_strategique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "faisabilite_technique",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "faisabilite_technique : appréciation fictive 8 sur dix."
+      },
+      {
+        "criterion": "attractivite_commerciale",
+        "score": 8,
+        "justification": "Appréciation synthétique de la fixture.",
+        "red_flags": [],
+        "evidence": "attractivite_commerciale : appréciation fictive 8 sur dix."
+      }
+    ],
+    "expected": "REVIEW",
+    "expected_score": null,
+    "annotation": "policy_fixture_not_human_reviewed"
+  }
+]

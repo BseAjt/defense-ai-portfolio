@@ -1,0 +1,5 @@
+# Phase 1 P0 validation
+
+Run from repository root: `python -m unittest discover -s tests -p 'test_phase1_p0.py' -v`.
+
+No SDK credentials, real requests or external data are required by the tests. The classifier now refuses external processing by default. For reviewed fictional/public input only, pass `approved_for_external=True` explicitly. Batch use also requires explicit per-item approval. Keyword screening is only a conservative additional control, not a classification guarantee. Existing CLI calls intentionally default to manual review; no automatic authorization is inferred. AO and PDF demos must likewise use only fictional or approved public data. Their bounded execution does not constitute a data-classification control. Token accounting checks usage after responses, so the final input can exceed the remaining token budget; transport timeout is not a hard wall-clock guarantee. A failed/incomplete run raises rather than returns a partial report. Live SDK compatibility and end-to-end testing remain pending.
