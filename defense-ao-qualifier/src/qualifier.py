@@ -9,6 +9,7 @@ import time
 from dataclasses import dataclass, asdict
 from typing import Optional
 from datetime import datetime
+import unicodedata
 
 
 # ── Tool definitions (function calling) ─────────────────────────────────────
@@ -37,13 +38,14 @@ TOOLS = [
                     "type": "string",
                     "description": "2-3 sentence justification grounded in the document"
                 },
+                "evidence": {"type":"string", "description":"Exact supporting quotation from the input document"},
                 "red_flags": {
                     "type": "array",
                     "items": {"type": "string"},
                     "description": "List of blocking issues identified, if any"
                 }
             },
-            "required": ["criterion", "score", "justification", "red_flags"]
+            "required": ["criterion", "score", "justification", "red_flags", "evidence"]
         }
     },
     {
@@ -110,6 +112,7 @@ class CriterionScore:
     score: int
     justification: str
     red_flags: list[str]
+    evidence: str = ""
 
 @dataclass
 class AOMetadata:
@@ -136,6 +139,45 @@ class QualificationReport:
     generated_at: str
 
 
+# Demo policy: higher scores are better, including the risk criterion.
+WEIGHTS = {"conformite_reglementaire":30, "fit_strategique":25,
+           "faisabilite_technique":20, "attractivite_commerciale":15, "risques":10}
+
+def _text(value):
+    return isinstance(value,str) and bool(value.strip())
+
+def _strings(value):
+    return isinstance(value,list) and all(_text(v) for v in value)
+
+def _normalize(value):
+    return " ".join(unicodedata.normalize("NFKC", value).casefold().split())
+
+def validated_criterion(payload, document):
+    expected = {"criterion","score","justification","red_flags","evidence"}
+    if not isinstance(payload,dict) or set(payload) != expected:
+        raise ValueError("Invalid criterion fields")
+    if (not isinstance(payload["criterion"],str) or payload["criterion"] not in WEIGHTS
+            or type(payload["score"]) is not int or not 0 <= payload["score"] <= 10
+            or not _text(payload["justification"]) or not _strings(payload["red_flags"])):
+        raise ValueError("Invalid criterion value")
+    quote = payload["evidence"]
+    if not _text(quote) or len(_normalize(quote)) < 12 or _normalize(quote) not in _normalize(document):
+        raise ValueError("Missing or unsupported evidence; manual review required")
+    return CriterionScore(**payload)
+
+def deterministic_decision(criteria):
+    items = list(criteria)
+    if len(items) != len(WEIGHTS) or {c.criterion for c in items} != set(WEIGHTS):
+        raise ValueError("Incomplete or duplicate criteria; manual review required")
+    if any(type(c.score) is not int or not 0 <= c.score <= 10 or not _text(c.evidence)
+           or not _strings(c.red_flags) for c in items):
+        raise ValueError("Invalid criteria; manual review required")
+    # Integer arithmetic with half-up rounding, not Python banker's rounding.
+    score = (sum(WEIGHTS[c.criterion]*c.score for c in items)+5)//10
+    veto = any(c.red_flags for c in items)
+    return score, ("NO-GO" if veto or score < 40 else "GO CONDITIONNEL" if score < 65 else "GO")
+
+
 # ── Prompts ──────────────────────────────────────────────────────────────────
 
 SYSTEM_PROMPT = """Tu es un expert en qualification d'appels d'offres pour le secteur défense et sécurité national français.
@@ -153,7 +195,7 @@ Pour chaque critère : utilise l'outil `score_criterion`.
 Pour les métadonnées : utilise `extract_metadata`.
 Pour la décision finale : utilise `emit_go_nogo`.
 
-Sois précis, factuel, et ancre chaque score dans le texte du document.
+Sois précis, factuel, et ancre chaque score dans le texte du document. Fournis une citation exacte dans evidence pour chaque critère. Un score élevé est favorable, y compris pour risques. Les red_flags sont des blocages. Le score et la décision finaux seront recalculés par le code.
 Ne commente pas ton processus — exécute directement les outils dans le bon ordre."""
 
 
@@ -216,20 +258,23 @@ class AOQualifierAgent:
                 seen_calls.add(signature)
 
                 if name == "extract_metadata":
-                    metadata = AOMetadata(**{k: inp.get(k, "N/A") for k in AOMetadata.__dataclass_fields__})
+                    required = {"reference","entite_adjudicatrice","objet","valeur_estimee","date_limite_remise"}
+                    if metadata is not None or not isinstance(inp,dict) or not required <= set(inp) or set(inp)-set(AOMetadata.__dataclass_fields__) or not all(_text(v) for v in inp.values()):
+                        raise ValueError("Invalid or duplicate metadata")
+                    metadata = AOMetadata(**inp)
                     result = {"status": "ok", "message": "Métadonnées enregistrées."}
 
                 elif name == "score_criterion":
-                    cs = CriterionScore(
-                        criterion=inp["criterion"],
-                        score=inp["score"],
-                        justification=inp["justification"],
-                        red_flags=inp.get("red_flags", [])
-                    )
+                    cs = validated_criterion(inp, ao_text)
+                    if any(c.criterion == cs.criterion for c in criteria_scores):
+                        raise ValueError("Duplicate criterion")
                     criteria_scores.append(cs)
                     result = {"status": "ok", "message": f"Score {inp['criterion']} = {inp['score']}/10 enregistré."}
 
                 elif name == "emit_go_nogo":
+                    if go_nogo is not None or not isinstance(inp,dict) or set(inp) != {"decision","score_global","synthese","conditions","next_steps"} or inp["decision"] not in ("GO","NO-GO","GO CONDITIONNEL") or type(inp["score_global"]) is not int or not 0 <= inp["score_global"] <= 100 or not _text(inp["synthese"]) or not _strings(inp["conditions"]) or not _strings(inp["next_steps"]):
+                        raise ValueError("Invalid or duplicate recommendation")
+                    deterministic_decision(criteria_scores)
                     go_nogo = inp
                     result = {"status": "ok", "message": "Décision finale enregistrée."}
 
@@ -258,14 +303,15 @@ class AOQualifierAgent:
         if not metadata or not go_nogo:
             raise RuntimeError("Pipeline incomplet : métadonnées ou décision manquantes.")
 
+        score, decision = deterministic_decision(criteria_scores)
         return QualificationReport(
             metadata=metadata,
             criteria_scores=criteria_scores,
-            decision=go_nogo["decision"],
-            score_global=go_nogo["score_global"],
-            synthese=go_nogo["synthese"],
-            conditions=go_nogo.get("conditions", []),
-            next_steps=go_nogo.get("next_steps", []),
+            decision=decision,
+            score_global=score,
+            synthese="Recommandation calculée par la politique de démonstration ; validation humaine requise.",
+            conditions=["Revue humaine des preuves et des blocages."],
+            next_steps=["Vérifier les citations et confirmer les critères avec un décideur."],
             tokens_used=total_tokens,
             processing_time_s=round(time.time() - start, 2),
             generated_at=datetime.now().isoformat()
@@ -297,13 +343,6 @@ def render_report(report: QualificationReport) -> str:
         ""
     ]
 
-    WEIGHTS = {
-        "conformite_reglementaire": 30,
-        "fit_strategique": 25,
-        "faisabilite_technique": 20,
-        "attractivite_commerciale": 15,
-        "risques": 10
-    }
 
     for cs in report.criteria_scores:
         weight = WEIGHTS.get(cs.criterion, 20)

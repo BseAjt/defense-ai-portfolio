@@ -7,7 +7,7 @@ import anthropic
 import json
 from dataclasses import dataclass
 from typing import Callable
-from src.qualifier import QualificationReport, render_report
+from src.qualifier import QualificationReport, render_report, deterministic_decision
 
 
 @dataclass
@@ -43,7 +43,7 @@ def eval_criteria_coverage(report: QualificationReport) -> EvalResult:
     return EvalResult(
         eval_name="criteria_coverage",
         score=score,
-        passed=not missing,
+        passed=not missing and len(report.criteria_scores) == 5 and found == expected,
         rationale=f"Critères manquants : {missing}" if missing else "Tous les critères sont présents."
     )
 
@@ -69,11 +69,11 @@ def eval_decision_consistency(report: QualificationReport) -> EvalResult:
     """Decision must be consistent with score_global."""
     score = report.score_global
     decision = report.decision
-    consistent = (
-        (decision == "GO" and score >= 65) or
-        (decision == "GO CONDITIONNEL" and 40 <= score < 65) or
-        (decision == "NO-GO" and score < 40)
-    )
+    try:
+        expected_score, expected_decision = deterministic_decision(report.criteria_scores)
+        consistent = (score, decision) == (expected_score, expected_decision)
+    except ValueError:
+        consistent = False
     return EvalResult(
         eval_name="decision_consistency",
         score=1.0 if consistent else 0.0,
