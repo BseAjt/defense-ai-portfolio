@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "INC-0-0",
+    "split": "dev",
+    "text": "bibliothèque : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-0-1",
+    "split": "dev",
+    "text": "bibliothèque : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-0-2",
+    "split": "dev",
+    "text": "bibliothèque : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-0-3",
+    "split": "dev",
+    "text": "bibliothèque : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-0-4",
+    "split": "dev",
+    "text": "bibliothèque : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-0-5",
+    "split": "dev",
+    "text": "bibliothèque : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-1-0",
+    "split": "dev",
+    "text": "médiathèque : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-1-1",
+    "split": "dev",
+    "text": "médiathèque : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-1-2",
+    "split": "dev",
+    "text": "médiathèque : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-1-3",
+    "split": "dev",
+    "text": "médiathèque : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-1-4",
+    "split": "dev",
+    "text": "médiathèque : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-1-5",
+    "split": "dev",
+    "text": "médiathèque : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-2-0",
+    "split": "test",
+    "text": "atelier municipal : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-2-1",
+    "split": "test",
+    "text": "atelier municipal : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-2-2",
+    "split": "test",
+    "text": "atelier municipal : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-2-3",
+    "split": "test",
+    "text": "atelier municipal : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-2-4",
+    "split": "test",
+    "text": "atelier municipal : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-2-5",
+    "split": "test",
+    "text": "atelier municipal : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-3-0",
+    "split": "test",
+    "text": "centre culturel : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-3-1",
+    "split": "test",
+    "text": "centre culturel : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-3-2",
+    "split": "test",
+    "text": "centre culturel : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-3-3",
+    "split": "test",
+    "text": "centre culturel : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-3-4",
+    "split": "test",
+    "text": "centre culturel : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-3-5",
+    "split": "test",
+    "text": "centre culturel : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-4-0",
+    "split": "test",
+    "text": "université : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-4-1",
+    "split": "test",
+    "text": "université : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-4-2",
+    "split": "test",
+    "text": "université : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-4-3",
+    "split": "test",
+    "text": "université : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-4-4",
+    "split": "test",
+    "text": "université : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-4-5",
+    "split": "test",
+    "text": "université : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-5-0",
+    "split": "test",
+    "text": "musée : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-5-1",
+    "split": "test",
+    "text": "musée : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-5-2",
+    "split": "test",
+    "text": "musée : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-5-3",
+    "split": "test",
+    "text": "musée : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-5-4",
+    "split": "test",
+    "text": "musée : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-5-5",
+    "split": "test",
+    "text": "musée : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-6-0",
+    "split": "test",
+    "text": "centre sportif : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-6-1",
+    "split": "test",
+    "text": "centre sportif : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-6-2",
+    "split": "test",
+    "text": "centre sportif : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-6-3",
+    "split": "test",
+    "text": "centre sportif : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-6-4",
+    "split": "test",
+    "text": "centre sportif : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-6-5",
+    "split": "test",
+    "text": "centre sportif : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-7-0",
+    "split": "test",
+    "text": "archives : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-7-1",
+    "split": "test",
+    "text": "archives : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-7-2",
+    "split": "test",
+    "text": "archives : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-7-3",
+    "split": "test",
+    "text": "archives : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-7-4",
+    "split": "test",
+    "text": "archives : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-7-5",
+    "split": "test",
+    "text": "archives : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-8-0",
+    "split": "test",
+    "text": "service administratif : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-8-1",
+    "split": "test",
+    "text": "service administratif : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-8-2",
+    "split": "test",
+    "text": "service administratif : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-8-3",
+    "split": "test",
+    "text": "service administratif : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-8-4",
+    "split": "test",
+    "text": "service administratif : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-8-5",
+    "split": "test",
+    "text": "service administratif : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-9-0",
+    "split": "test",
+    "text": "école fictive : Interruption générale du réseau de démonstration ; 700 usagers fictifs affectés.",
+    "mock_output": {
+      "priority": "P1",
+      "category": "reseau",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "NOC-DIRISI (niveau 2)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P1",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-9-1",
+    "split": "test",
+    "text": "école fictive : Application centrale fictive indisponible ; 80 usagers.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "applicatif",
+      "subcategory": "simulation",
+      "impact_scope": "site",
+      "assigned_team": "Support-N2-Apps",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P2",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-9-2",
+    "split": "test",
+    "text": "école fictive : Fonction locale dégradée pour une équipe fictive de dix personnes.",
+    "mock_output": {
+      "priority": "P3",
+      "category": "poste_travail",
+      "subcategory": "simulation",
+      "impact_scope": "equipe",
+      "assigned_team": "Support-N1",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P3",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-9-3",
+    "split": "test",
+    "text": "école fictive : Question mineure sur le réglage de la sonnerie.",
+    "mock_output": {
+      "priority": "P4",
+      "category": "telephonie",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-Voix-Défense",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "P4",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-9-4",
+    "split": "test",
+    "text": "école fictive : Sortie simulée incomplète.",
+    "mock_output": {
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": 0.8,
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  },
+  {
+    "id": "INC-9-5",
+    "split": "test",
+    "text": "école fictive : Sortie simulée avec confiance non numérique.",
+    "mock_output": {
+      "priority": "P2",
+      "category": "inconnu",
+      "subcategory": "simulation",
+      "impact_scope": "utilisateur_unique",
+      "assigned_team": "Support-N1 (triage manuel requis)",
+      "confidence": "0.8",
+      "classification_rationale": "Classification fictive de référence.",
+      "suggested_actions": [
+        "Vérification humaine"
+      ],
+      "sovereign_flag": false
+    },
+    "expected": "REVIEW",
+    "annotation": "synthetic_fixture_not_human_reviewed"
+  }
+]
