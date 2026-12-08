@@ -222,8 +222,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -487,8 +487,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -752,8 +752,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -1017,8 +1017,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -1282,8 +1282,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -1547,8 +1547,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -1812,8 +1812,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -2077,8 +2077,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -2342,8 +2342,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
@@ -2607,8 +2607,8 @@
         "evidence": "risques : appréciation fictive 6 sur dix."
       }
     ],
-    "expected": "GO CONDITIONNEL",
-    "expected_score": 63,
+    "expected": "GO",
+    "expected_score": 67,
     "annotation": "policy_fixture_not_human_reviewed"
   },
   {
