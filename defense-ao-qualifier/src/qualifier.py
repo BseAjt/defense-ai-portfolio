@@ -160,8 +160,14 @@ Ne commente pas ton processus — exécute directement les outils dans le bon or
 # ── Core agent ───────────────────────────────────────────────────────────────
 
 class AOQualifierAgent:
-    def __init__(self, api_key: Optional[str] = None):
-        self.client = anthropic.Anthropic(api_key=api_key)
+    def __init__(self, api_key: Optional[str] = None, *, max_turns: int = 8, max_total_tokens: int = 32000, deadline_seconds: float = 90):
+        if not (1 <= max_turns <= 32 and 1 <= max_total_tokens <= 1000000
+                and 0 < deadline_seconds <= 600):
+            raise ValueError("Invalid execution budget")
+        self.max_turns = max_turns
+        self.max_total_tokens = max_total_tokens
+        self.deadline_seconds = deadline_seconds
+        self.client = anthropic.Anthropic(api_key=api_key, max_retries=0)
         self.model = "claude-sonnet-4-6"
 
     def qualify(self, ao_text: str) -> QualificationReport:
@@ -176,16 +182,26 @@ class AOQualifierAgent:
         total_tokens = 0
 
         # Agentic loop — continue until model stops using tools
-        while True:
+        deadline = time.monotonic() + self.deadline_seconds
+        seen_calls = set()
+        for _ in range(self.max_turns):
+            remaining = deadline - time.monotonic()
+            if remaining <= 0 or total_tokens >= self.max_total_tokens:
+                raise RuntimeError("Agent execution budget exhausted")
             response = self.client.messages.create(
                 model=self.model,
-                max_tokens=4096,
+                max_tokens=min(4096, self.max_total_tokens - total_tokens),
+                timeout=remaining,
                 system=SYSTEM_PROMPT,
                 tools=TOOLS,
                 messages=messages
             )
 
             total_tokens += response.usage.input_tokens + response.usage.output_tokens
+            if total_tokens > self.max_total_tokens or time.monotonic() >= deadline:
+                raise RuntimeError("Agent execution budget exhausted")
+            if response.stop_reason not in ("tool_use", "end_turn"):
+                raise RuntimeError("Agent response incomplete")
 
             # Collect tool calls from this turn
             tool_uses = [b for b in response.content if b.type == "tool_use"]
@@ -194,6 +210,10 @@ class AOQualifierAgent:
             for tool_use in tool_uses:
                 name = tool_use.name
                 inp = tool_use.input
+                signature = (tool_use.name, json.dumps(inp, sort_keys=True))
+                if signature in seen_calls:
+                    raise RuntimeError("Repeated tool call")
+                seen_calls.add(signature)
 
                 if name == "extract_metadata":
                     metadata = AOMetadata(**{k: inp.get(k, "N/A") for k in AOMetadata.__dataclass_fields__})
@@ -228,8 +248,12 @@ class AOQualifierAgent:
                 messages.append({"role": "user", "content": tool_results})
 
             # Exit when model stops calling tools
-            if response.stop_reason == "end_turn" or not tool_uses:
+            if response.stop_reason == "end_turn" and not tool_uses:
                 break
+            if not tool_uses:
+                raise RuntimeError("Agent response incomplete")
+        else:
+            raise RuntimeError("Agent iteration limit reached")
 
         if not metadata or not go_nogo:
             raise RuntimeError("Pipeline incomplet : métadonnées ou décision manquantes.")

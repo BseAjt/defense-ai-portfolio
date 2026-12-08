@@ -14,6 +14,7 @@ import anthropic
 import json
 import time
 import sys
+import unicodedata
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Generator
@@ -56,6 +57,16 @@ SOVEREIGN_KEYWORDS = [
 ]
 
 
+def requires_manual_review(text: str) -> bool:
+    """Conservative demo-only gate, not a complete data classification system."""
+    if not isinstance(text, str) or not text.strip() or len(text) > 16000:
+        return True
+    normalized = unicodedata.normalize("NFKC", text).casefold()
+    normalized = " ".join(normalized.split())
+    return any(keyword.casefold().strip() in normalized
+               for keyword in SOVEREIGN_KEYWORDS)
+
+
 SYSTEM_PROMPT = """Tu es un agent de triage ITSM pour les systèmes d'information du Ministère des Armées français.
 
 Ta mission : analyser un incident déclaré par un utilisateur et produire immédiatement une classification structurée.
@@ -93,7 +104,8 @@ class IncidentClassifier:
         self,
         incident_text: str,
         incident_id: str = "INC-UNKNOWN",
-        show_stream: bool = True
+        show_stream: bool = True,
+        *, approved_for_external: bool = False
     ) -> IncidentClassification:
         """
         Classify an incident using streaming API.
@@ -102,6 +114,16 @@ class IncidentClassifier:
         This pattern is key for SA demos: shows live responsiveness while
         ensuring structured output integrity.
         """
+        # Explicit authorization is required even if no keyword matches.
+        # Unknown or unapproved data never reaches the SDK.
+        if approved_for_external is not True or requires_manual_review(incident_text):
+            return IncidentClassification(
+                incident_id=incident_id, priority="P2", category="securite",
+                subcategory="manual_review_required", impact_scope="utilisateur_unique",
+                assigned_team=ROUTING_TABLE["securite"], confidence=0.0,
+                classification_rationale="External processing blocked; manual review required.",
+                suggested_actions=["Triage manuel requis"], sovereign_flag=True,
+                processing_time_s=0.0, tokens_used=0)
         start = time.time()
         full_response = ""
         input_tokens = 0
@@ -140,8 +162,8 @@ class IncidentClassifier:
 
         # Enrich with sovereign keyword detection (deterministic — doesn't rely on LLM)
         text_lower = incident_text.lower()
-        if any(kw in text_lower for kw in SOVEREIGN_KEYWORDS):
-            classification.sovereign_flag = True
+        if classification.sovereign_flag:
+            classification.assigned_team = ROUTING_TABLE["securite"]
 
         classification.processing_time_s = round(time.time() - start, 2)
         classification.tokens_used = input_tokens + output_tokens
@@ -150,7 +172,8 @@ class IncidentClassifier:
     def classify_batch(
         self,
         incidents: list[dict],
-        show_stream: bool = False
+        show_stream: bool = False,
+        *, approved_for_external: bool = False
     ) -> list[IncidentClassification]:
         """Classify multiple incidents. show_stream=False for batch processing."""
         results = []
@@ -158,7 +181,8 @@ class IncidentClassifier:
             result = self.classify_streaming(
                 incident_text=inc["description"],
                 incident_id=inc.get("id", f"INC-{len(results)+1:04d}"),
-                show_stream=show_stream
+                show_stream=show_stream,
+                approved_for_external=approved_for_external and inc.get("approved_for_external") is True
             )
             results.append(result)
         return results
@@ -200,7 +224,7 @@ class IncidentClassifier:
                 impact_scope="utilisateur_unique",
                 assigned_team=ROUTING_TABLE["inconnu"],
                 confidence=0.0,
-                classification_rationale=f"Parse error: {e}. Raw: {raw[:200]}",
+                classification_rationale="Invalid model response; manual review required.",
                 suggested_actions=["Triage manuel requis"],
                 sovereign_flag=False,
                 processing_time_s=0.0,
